@@ -1,0 +1,4 @@
+.idea
+.env
+*.evn
+node_modules
